@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew & Bean | Premium Coffee House</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="header">
+        <nav class="container">
+            <div class="logo">
+                <a href="#home">Brew & Bean</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content container">
+                <h1>Awaken Your Senses</h1>
+                <p>Experience the finest artisan coffee, ethically sourced and roasted to perfection.</p>
+                <a href="#menu" class="btn primary-btn">View Our Menu</a>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section container">
+            <h2 class="section-title">Our Menu</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="coffee">Coffee</button>
+                <button class="filter-btn" data-filter="tea">Tea</button>
+                <button class="filter-btn" data-filter="pastry">Pastries</button>
+            </div>
+            <div id="menu-grid" class="menu-grid">
+                <!-- Menu items will be injected by JavaScript -->
+            </div>
+        </section>
+
+        <section id="about" class="about-section container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="Coffee shop interior">
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title">Our Story</h2>
+                    <p>Founded in 2010, Brew & Bean started with a simple mission: to bring the highest quality coffee to our local community. We believe that every cup tells a story, from the soil where the beans were grown to the hands that roast them.</p>
+                    <p>Our beans are sourced directly from sustainable farms across the globe, ensuring fair wages for farmers and exceptional flavor for you.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section container">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Location</h3>
+                    <p>123 Coffee Lane, Barista Town, CA 90210</p>
+                    <h3>Hours</h3>
+                    <p>Mon - Fri: 7:00 AM - 8:00 PM</p>
+                    <p>Sat - Sun: 8:00 AM - 9:00 PM</p>
+                    <h3>Contact</h3>
+                    <p>Phone: (555) 123-4567</p>
+                    <p>Email: hello@brewandbean.com</p>
+                </div>
+                <div class="contact-form-container">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn primary-btn">Send Message</button>
+                    </form>
+                    <div id="form-message" class="hidden"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2024 Brew & Bean. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
